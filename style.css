@@ -1,0 +1,56 @@
+.one {
+       border: solid;
+border-width: 2px;
+border-style:groove;
+padding-left: 100px;
+width:200px;
+margin-left:200px;
+margin-top: -50px;
+padding-top:50px;
+padding-bottom:50px;
+border-color: aqua;
+}
+
+.two {
+       border: solid;
+border-width: thick;
+border-style: groove;
+width:100px;
+padding-left:50px;
+border-color: blue;
+}
+
+.three {
+       border-top: solid;
+border-width: 1px 4px 12px 4px ;
+padding-top: 20px;;
+width: 200px;
+margin-left: 500px;
+border: 3px;
+
+
+}
+
+.umair{
+       
+       border-color: blueviolet;
+        
+       color: aqua;
+       border: 10px solid;
+       border-width:10px;
+       margin: -5px;
+       margin-bottom: 100px;
+       width:100px;
+       text-align: center;
+       margin-left: 300px;
+       margin-top:50px;
+}
+.four{
+       border: solid;
+       border-width: 1px 4px 12px 4px ;
+       border-style:outset;
+              width: 100px;
+              margin-left:100px;
+              border-top-color: aquamarine;
+              border-bottom-color:rgb(5, 123, 24);
+}
